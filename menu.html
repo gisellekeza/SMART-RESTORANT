@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Restaurant - Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>🍽 Smart Restaurant</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="register.html">Register</a>
+    </nav>
+</header>
+
+<section class="menu">
+    <h2>Our Menu</h2>
+
+    <div class="food-item">
+        <h3>🍕 Pizza</h3>
+        <p>$10</p>
+        <button onclick="addToCart('Pizza',10)">Add to Cart</button>
+    </div>
+
+    <div class="food-item">
+        <h3>🍔 Burger</h3>
+        <p>$8</p>
+        <button onclick="addToCart('Burger',8)">Add to Cart</button>
+    </div>
+
+    <div class="food-item">
+        <h3>🥗 Salad</h3>
+        <p>$6</p>
+        <button onclick="addToCart('Salad',6)">Add to Cart</button>
+    </div>
+
+    <h3>Total: $<span id="total">0</span></h3>
+</section>
+
+<footer>
+    <p>© 2026 Smart Restaurant</p>
+</footer>
+
+</body>
+</html>
